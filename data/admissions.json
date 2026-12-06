@@ -1,698 +1,741 @@
 [
- {
-  "id": "du",
-  "name": "University of Dhaka (DU)",
-  "nameBn": "ঢাকা বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Classes begin 28 Mar 2027",
-  "noteBn": "ক্লাস শুরু ২৮ মার্চ ২০২৭",
-  "events": [
-   {
-    "label": "Online application",
-    "labelBn": "অনলাইনে আবেদন",
-    "start": "2026-11-11T12:00:00+06:00",
-    "end": "2026-11-25T23:59:00+06:00",
-    "time": true
-   },
-   {
-    "label": "IBA unit exam",
-    "labelBn": "আইবিএ ইউনিট পরীক্ষা",
-    "start": "2026-12-05T10:00:00+06:00",
-    "time": true
-   },
-   {
-    "label": "Science unit exam",
-    "labelBn": "বিজ্ঞান ইউনিট পরীক্ষা",
-    "start": "2026-12-12T11:00:00+06:00",
-    "time": true
-   },
-   {
-    "label": "Arts, Law & Social Science unit",
-    "labelBn": "কলা, আইন ও সামাজিক বিজ্ঞান ইউনিট",
-    "start": "2026-12-19T11:00:00+06:00",
-    "time": true
-   },
-   {
-    "label": "Fine Arts unit exam",
-    "labelBn": "চারুকলা ইউনিট পরীক্ষা",
-    "start": "2026-12-22T11:00:00+06:00",
-    "time": true
-   },
-   {
-    "label": "Business Studies unit exam",
-    "labelBn": "বাণিজ্য ইউনিট পরীক্ষা",
-    "start": "2026-12-26T11:00:00+06:00",
-    "time": true
-   }
-  ]
- },
- {
-  "id": "mist",
-  "name": "MIST",
-  "nameBn": "এমআইএসটি",
-  "cat": "Engineering",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Online application",
-    "labelBn": "অনলাইনে আবেদন",
-    "start": "2027-01-05T00:00:00+06:00",
-    "end": "2027-01-21T23:59:00+06:00",
-    "time": false
-   },
-   {
-    "label": "C unit admission test",
-    "labelBn": "সি ইউনিট ভর্তি পরীক্ষা",
-    "start": "2027-02-05T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B unit admission test",
-    "labelBn": "বি ইউনিট ভর্তি পরীক্ষা",
-    "start": "2027-02-06T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "A unit admission test",
-    "labelBn": "এ ইউনিট ভর্তি পরীক্ষা",
-    "start": "2027-02-06T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "ku",
-  "name": "Khulna University (KU)",
-  "nameBn": "খুলনা বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "A unit exam (Science)",
-    "labelBn": "এ ইউনিট পরীক্ষা (বিজ্ঞান)",
-    "start": "2027-02-04T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B unit exam (Biological Science)",
-    "labelBn": "বি ইউনিট পরীক্ষা (জীববিজ্ঞান)",
-    "start": "2027-02-04T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "D unit exam (Business)",
-    "labelBn": "ডি ইউনিট পরীক্ষা (বাণিজ্য)",
-    "start": "2027-02-05T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "C unit exam (Humanities)",
-    "labelBn": "সি ইউনিট পরীক্ষা (মানবিক)",
-    "start": "2027-02-05T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "jnu",
-  "name": "Jagannath University (JnU)",
-  "nameBn": "জগন্নাথ বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Online application",
-    "labelBn": "অনলাইনে আবেদন",
-    "start": "2026-11-25T00:00:00+06:00",
-    "end": "2026-12-10T23:59:00+06:00",
-    "time": false
-   },
-   {
-    "label": "A unit exam (Science)",
-    "labelBn": "এ ইউনিট পরীক্ষা (বিজ্ঞান)",
-    "start": "2027-01-01T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "E unit exam (Fine Arts)",
-    "labelBn": "ই ইউনিট পরীক্ষা (চারুকলা)",
-    "start": "2027-01-08T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B unit exam (Humanities)",
-    "labelBn": "বি ইউনিট পরীক্ষা (মানবিক)",
-    "start": "2027-01-15T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "C unit exam (Business)",
-    "labelBn": "সি ইউনিট পরীক্ষা (বাণিজ্য)",
-    "start": "2027-01-22T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "D unit exam (Social Science)",
-    "labelBn": "ডি ইউনিট পরীক্ষা (সমাজবিজ্ঞান)",
-    "start": "2027-01-23T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "ru",
-  "name": "Rajshahi University (RU)",
-  "nameBn": "রাজশাহী বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Tests held in 7 divisional cities",
-  "noteBn": "সাতটি বিভাগীয় শহরে পরীক্ষা হবে",
-  "events": [
-   {
-    "label": "Preliminary application",
-    "labelBn": "প্রাথমিক আবেদন",
-    "start": "2026-11-15T00:00:00+06:00",
-    "end": "2026-11-30T23:59:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B unit exam (Business)",
-    "labelBn": "বি ইউনিট পরীক্ষা (বাণিজ্য)",
-    "start": "2027-02-12T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "C unit exam (Science)",
-    "labelBn": "সি ইউনিট পরীক্ষা (বিজ্ঞান)",
-    "start": "2027-02-13T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "A unit exam (Humanities)",
-    "labelBn": "এ ইউনিট পরীক্ষা (মানবিক)",
-    "start": "2027-02-20T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "kuet",
-  "name": "KUET",
-  "nameBn": "কুয়েট",
-  "cat": "Engineering",
-  "status": "confirmed",
-  "note": "Held in Khulna, Dhaka and Rajshahi",
-  "noteBn": "খুলনা, ঢাকা ও রাজশাহীতে একযোগে",
-  "events": [
-   {
-    "label": "Online application",
-    "labelBn": "অনলাইনে আবেদন",
-    "start": "2026-11-10T00:00:00+06:00",
-    "end": "2026-12-10T23:59:00+06:00",
-    "time": false
-   },
-   {
-    "label": "First-year admission test",
-    "labelBn": "প্রথম বর্ষ ভর্তি পরীক্ষা",
-    "start": "2027-01-08T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "ruet",
-  "name": "RUET",
-  "nameBn": "রুয়েট",
-  "cat": "Engineering",
-  "status": "probable",
-  "note": "Probable date; details to be announced",
-  "noteBn": "সম্ভাব্য তারিখ; বিস্তারিত পরে",
-  "events": [
-   {
-    "label": "Admission test (probable)",
-    "labelBn": "ভর্তি পরীক্ষা (সম্ভাব্য)",
-    "start": "2027-01-14T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "cu",
-  "name": "Chittagong University (CU)",
-  "nameBn": "চট্টগ্রাম বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Online application",
-    "labelBn": "অনলাইনে আবেদন",
-    "start": "2026-12-10T00:00:00+06:00",
-    "end": "2027-01-10T23:59:00+06:00",
-    "time": false
-   },
-   {
-    "label": "C unit exam (Business)",
-    "labelBn": "সি ইউনিট পরীক্ষা (বাণিজ্য)",
-    "start": "2027-01-29T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "A unit exam (Science)",
-    "labelBn": "এ ইউনিট পরীক্ষা (বিজ্ঞান)",
-    "start": "2027-01-30T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B1 unit exam",
-    "labelBn": "বি১ ইউনিট পরীক্ষা",
-    "start": "2027-02-03T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B2 unit exam",
-    "labelBn": "বি২ ইউনিট পরীক্ষা",
-    "start": "2027-02-04T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B unit exam (Humanities)",
-    "labelBn": "বি ইউনিট পরীক্ষা (মানবিক)",
-    "start": "2027-02-05T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "D unit exam (Social Science)",
-    "labelBn": "ডি ইউনিট পরীক্ষা (সমাজবিজ্ঞান)",
-    "start": "2027-02-06T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "D1 unit exam",
-    "labelBn": "ডি১ ইউনিট পরীক্ষা",
-    "start": "2027-02-08T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "gst",
-  "name": "GST Cluster (General, Science & Tech)",
-  "nameBn": "গুচ্ছ (GST) ভর্তি",
-  "cat": "Cluster",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "B unit exam (Humanities)",
-    "labelBn": "বি ইউনিট পরীক্ষা (মানবিক)",
-    "start": "2027-03-19T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "C unit exam (Business)",
-    "labelBn": "সি ইউনিট পরীক্ষা (বাণিজ্য)",
-    "start": "2027-03-20T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "A unit exam (Science)",
-    "labelBn": "এ ইউনিট পরীক্ষা (বিজ্ঞান)",
-    "start": "2027-03-27T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "buet",
-  "name": "BUET",
-  "nameBn": "বুয়েট",
-  "cat": "Engineering",
-  "status": "confirmed",
-  "note": "Applications open 21 Nov; closing date not announced yet",
-  "noteBn": "আবেদন শুরু ২১ নভেম্বর; শেষ তারিখ এখনো ঘোষণা হয়নি",
-  "events": [
-   {
-    "label": "Application opens",
-    "labelBn": "আবেদন শুরু",
-    "start": "2026-11-21T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "Admission test",
-    "labelBn": "ভর্তি পরীক্ষা",
-    "start": "2027-01-16T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "mbbs",
-  "name": "Medical (MBBS/BDS)",
-  "nameBn": "মেডিকেল (MBBS/BDS)",
-  "cat": "Medical",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Medical & dental admission test",
-    "labelBn": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা",
-    "start": "2026-12-18T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "cou",
-  "name": "Comilla University (CoU)",
-  "nameBn": "কুমিল্লা বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Date from the AD-CLANDER sheet; confirm on the official site",
-  "noteBn": "তারিখ AD-CLANDER শিট থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Online application",
-    "labelBn": "অনলাইনে আবেদন",
-    "start": "2026-12-10T00:00:00+06:00",
-    "end": "2026-12-31T23:59:00+06:00",
-    "time": false
-   },
-   {
-    "label": "Admission test",
-    "labelBn": "ভর্তি পরীক্ষা",
-    "start": "2027-02-05T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "butex",
-  "name": "BUTEX",
-  "nameBn": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (BUTEX)",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Date from the AD-CLANDER sheet; confirm on the official site",
-  "noteBn": "তারিখ AD-CLANDER শিট থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Admission test",
-    "labelBn": "ভর্তি পরীক্ষা",
-    "start": "2027-01-29T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "cuet",
-  "name": "CUET",
-  "nameBn": "চুয়েট",
-  "cat": "Engineering",
-  "status": "probable",
-  "note": "Date from the AD-CLANDER sheet; confirm on the official site",
-  "noteBn": "তারিখ AD-CLANDER শিট থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Admission test (probable)",
-    "labelBn": "ভর্তি পরীক্ষা (সম্ভাব্য)",
-    "start": "2027-01-23T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "agri",
-  "name": "Agri Cluster",
-  "nameBn": "কৃষি গুচ্ছ",
-  "cat": "Cluster",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Admission test",
-    "labelBn": "ভর্তি পরীক্ষা",
-    "start": "2027-01-02T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "A unit exam",
-    "labelBn": "এ ইউনিট পরীক্ষা",
-    "start": "2027-02-05T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B unit exam",
-    "labelBn": "বি ইউনিট পরীক্ষা",
-    "start": "2027-02-06T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "C unit exam",
-    "labelBn": "সি ইউনিট পরীক্ষা",
-    "start": "2027-02-07T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "sust",
-  "name": "SUST",
-  "nameBn": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (SUST)",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "A unit admission test",
-    "labelBn": "এ ইউনিট ভর্তি পরীক্ষা",
-    "start": "2027-01-17T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "B unit admission test",
-    "labelBn": "বি ইউনিট ভর্তি পরীক্ষা",
-    "start": "2027-01-18T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "hstu",
-  "name": "HSTU",
-  "nameBn": "হাজী দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (HSTU)",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Date from the AD-CLANDER sheet; confirm on the official site",
-  "noteBn": "তারিখ AD-CLANDER শিট থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Admission tests begin (24–28 Jan)",
-    "labelBn": "ভর্তি পরীক্ষা শুরু (২৪–২৮ জানুয়ারি)",
-    "start": "2027-01-24T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "bup",
-  "name": "BUP",
-  "nameBn": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস (BUP)",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "FBS admission test",
-    "labelBn": "ভর্তি পরীক্ষা (FBS)",
-    "start": "2027-01-01T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "FASS admission test",
-    "labelBn": "ভর্তি পরীক্ষা (FASS)",
-    "start": "2027-01-02T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "Admission test (FST, FET & FMS)",
-    "labelBn": "ভর্তি পরীক্ষা (FST, FET ও FMS)",
-    "start": "2027-01-08T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "FSSS admission test",
-    "labelBn": "ভর্তি পরীক্ষা (FSSS)",
-    "start": "2027-01-08T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "FBS admission test (2nd date)",
-    "labelBn": "ভর্তি পরীক্ষা (FBS, ২য় তারিখ)",
-    "start": "2027-01-09T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "maritime",
-  "name": "Maritime University",
-  "nameBn": "মেরিটাইম বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "FMGP admission test",
-    "labelBn": "ভর্তি পরীক্ষা (FMGP)",
-    "start": "2026-12-29T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "FSA admission test",
-    "labelBn": "ভর্তি পরীক্ষা (FSA)",
-    "start": "2026-12-29T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "FEOS admission test",
-    "labelBn": "ভর্তি পরীক্ষা (FEOS)",
-    "start": "2026-12-30T00:00:00+06:00",
-    "time": false
-   },
-   {
-    "label": "FET admission test",
-    "labelBn": "ভর্তি পরীক্ষা (FET)",
-    "start": "2026-12-30T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "aviation",
-  "name": "Aviation University (AAUB)",
-  "nameBn": "এভিয়েশন বিশ্ববিদ্যালয় (AAUB)",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Dates from the ACS schedule (updated 11 Nov 2026); confirm on the official site",
-  "noteBn": "তারিখ ACS শিডিউল (১১ নভেম্বর ২০২৬ আপডেট) থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Admission test",
-    "labelBn": "ভর্তি পরীক্ষা",
-    "start": "2027-01-30T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "ju",
-  "name": "Jahangirnagar University (JU)",
-  "nameBn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "confirmed",
-  "note": "Date from the AD-CLANDER sheet; confirm on the official site",
-  "noteBn": "তারিখ AD-CLANDER শিট থেকে; অফিসিয়াল সাইটে যাচাই করুন",
-  "events": [
-   {
-    "label": "Admission tests (10–21 Jan)",
-    "labelBn": "ভর্তি পরীক্ষা (১০–২১ জানুয়ারি)",
-    "start": "2027-01-10T00:00:00+06:00",
-    "time": false
-   }
-  ]
- },
- {
-  "id": "afmc",
-  "name": "AFMC",
-  "nameBn": "এএফএমসি",
-  "cat": "Medical",
-  "status": "tba",
-  "note": "Dates not announced yet",
-  "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
-  "events": []
- },
- {
-  "id": "iut",
-  "name": "IUT",
-  "nameBn": "আইইউটি",
-  "cat": "Engineering",
-  "status": "tba",
-  "note": "Dates not announced yet",
-  "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
-  "events": []
- },
- {
-  "id": "dcu",
-  "name": "Dhaka Central University",
-  "nameBn": "ঢাকা সেন্ট্রাল ইউনিভার্সিটি",
-  "cat": "Private",
-  "status": "tba",
-  "note": "Dates not announced yet",
-  "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
-  "events": []
- },
- {
-  "id": "nursing",
-  "name": "Nursing",
-  "nameBn": "নার্সিং",
-  "cat": "Medical",
-  "status": "tba",
-  "note": "Dates not announced yet",
-  "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
-  "events": []
- },
- {
-  "id": "butexcol",
-  "name": "BUTEX affiliated colleges",
-  "nameBn": "বুটেক্স অধিভুক্ত কলেজ",
-  "cat": "Public",
-  "status": "tba",
-  "note": "Dates not announced yet",
-  "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
-  "events": []
- },
- {
-  "id": "dutech",
-  "name": "DU Technology unit",
-  "nameBn": "ঢাবি প্রযুক্তি ইউনিট",
-  "cat": "Public",
-  "status": "tba",
-  "note": "Dates not announced yet",
-  "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
-  "events": []
- },
- {
-  "id": "bhpi",
-  "name": "BHPI",
-  "nameBn": "বাংলাদেশ হেলথ প্রফেশনস ইনস্টিটিউট (BHPI)",
-  "cat": "Medical",
-  "status": "tba",
-  "note": "Dates not announced yet",
-  "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
-  "events": []
- },
- {
-  "id": "nu",
-  "name": "National University (NU)",
-  "nameBn": "জাতীয় বিশ্ববিদ্যালয়",
-  "cat": "Public",
-  "status": "tba",
-  "note": "Dates not announced yet",
-  "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
-  "events": []
- }
+  {
+    "id": "du",
+    "name": "University of Dhaka (DU)",
+    "nameBn": "ঢাকা বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "2,48,224 applicants for 6,125 seats; Classes begin 28 Mar 2027",
+    "noteBn": "৬,১২৫ আসনের বিপরীতে আবেদনকারী ২,৪৮,২২৪ জন; ক্লাস শুরু ২৮ মার্চ ২০২৭",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-11-11T12:00:00+06:00",
+        "end": "2026-11-28T23:59:00+06:00",
+        "time": true
+      },
+      {
+        "label": "IBA unit exam",
+        "labelBn": "আইবিএ ইউনিট পরীক্ষা",
+        "start": "2026-12-05T10:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "Science unit exam",
+        "labelBn": "বিজ্ঞান ইউনিট পরীক্ষা",
+        "start": "2026-12-12T11:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "Arts, Law & Social Science unit",
+        "labelBn": "কলা, আইন ও সামাজিক বিজ্ঞান ইউনিট",
+        "start": "2026-12-19T11:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "Fine Arts unit exam",
+        "labelBn": "চারুকলা ইউনিট পরীক্ষা",
+        "start": "2026-12-22T11:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "Business Studies unit exam",
+        "labelBn": "বাণিজ্য ইউনিট পরীক্ষা",
+        "start": "2026-12-26T11:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "mbbs",
+    "name": "Medical (MBBS/BDS)",
+    "nameBn": "মেডিকেল (MBBS/BDS)",
+    "cat": "Medical",
+    "status": "confirmed",
+    "note": "Applications closed 3 Dec 2026; 5,815 seats (MBBS & BDS)",
+    "noteBn": "আবেদন শেষ হয়েছে ৩ ডিসেম্বর ২০২৬; মোট আসন ৫,৮১৫টি (MBBS ও BDS)",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-11-10T00:00:00+06:00",
+        "end": "2026-12-03T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "Medical & dental admission test",
+        "labelBn": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষা",
+        "start": "2026-12-18T10:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "jnu",
+    "name": "Jagannath University (JnU)",
+    "nameBn": "জগন্নাথ বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "All tests held in Dhaka from 10:00–11:00 am",
+    "noteBn": "সকল পরীক্ষা ঢাকায় সকাল ১০:০০–১১:০০টায় অনুষ্ঠিত হবে",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-11-15T12:00:00+06:00",
+        "end": "2026-12-10T23:59:00+06:00",
+        "time": true
+      },
+      {
+        "label": "A unit exam (Science)",
+        "labelBn": "এ ইউনিট পরীক্ষা (বিজ্ঞান)",
+        "start": "2027-01-01T10:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "E unit exam (Fine Arts)",
+        "labelBn": "ই ইউনিট পরীক্ষা (চারুকলা)",
+        "start": "2027-01-08T10:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "B unit exam (Humanities)",
+        "labelBn": "বি ইউনিট পরীক্ষা (মানবিক)",
+        "start": "2027-01-15T10:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "C unit exam (Business)",
+        "labelBn": "সি ইউনিট পরীক্ষা (বাণিজ্য)",
+        "start": "2027-01-22T10:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "D unit exam (Social Science)",
+        "labelBn": "ডি ইউনিট পরীক্ষা (সমাজবিজ্ঞান)",
+        "start": "2027-01-23T10:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "agri",
+    "name": "Agri Cluster",
+    "nameBn": "কৃষি গুচ্ছ",
+    "cat": "Cluster",
+    "status": "confirmed",
+    "note": "3,795 seats across agricultural universities",
+    "noteBn": "কৃষি গুচ্ছে মোট আসন ৩,৭৯৫টি",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-11-25T00:00:00+06:00",
+        "end": "2026-12-15T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "Admission test",
+        "labelBn": "ভর্তি পরীক্ষা",
+        "start": "2027-01-02T11:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "kuet",
+    "name": "KUET",
+    "nameBn": "কুয়েট",
+    "cat": "Engineering",
+    "status": "confirmed",
+    "note": "1,105 seats across 17 departments; held in Khulna, Dhaka & Rajshahi",
+    "noteBn": "১৭টি বিভাগে ১,১০৫টি আসন; খুলনা, ঢাকা ও রাজশাহীতে পরীক্ষা",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-11-10T00:00:00+06:00",
+        "end": "2026-12-10T21:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "First-year admission test",
+        "labelBn": "প্রথম বর্ষ ভর্তি পরীক্ষা",
+        "start": "2027-01-08T09:30:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "ju",
+    "name": "Jahangirnagar University (JU)",
+    "nameBn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "1,848 seats across 37 departments & institutes (excludes Fri & Sat)",
+    "noteBn": "৩৭টি বিভাগ ও ইনস্টিটিউটে ১,৮৪৮টি আসন (শুক্র ও শনি বাদে পরীক্ষা)",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-11-22T10:00:00+06:00",
+        "end": "2026-12-15T23:59:00+06:00",
+        "time": true
+      },
+      {
+        "label": "Admission tests (10–21 Jan)",
+        "labelBn": "ভর্তি পরীক্ষা (১০–২১ জানুয়ারি)",
+        "start": "2027-01-10T00:00:00+06:00",
+        "end": "2027-01-21T23:59:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "afmc",
+    "name": "AFMC",
+    "nameBn": "এএফএমসি",
+    "cat": "Medical",
+    "status": "confirmed",
+    "note": "AFMC, 5 Army & Naval Medical Colleges; admit card 12–15 Jan",
+    "noteBn": "এএফএমসি, ৫টি আর্মি ও নেভাল মেডিকেল কলেজ; প্রবেশপত্র ১২–১৫ জানু",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-11-29T12:00:00+06:00",
+        "end": "2027-01-04T23:59:00+06:00",
+        "time": true
+      },
+      {
+        "label": "MBBS admission test",
+        "labelBn": "এমবিবিএস ভর্তি পরীক্ষা",
+        "start": "2027-01-15T10:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "bup",
+    "name": "BUP",
+    "nameBn": "বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস (BUP)",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Revised schedule; eligible list 10 Jan, admit cards from 11 Jan",
+    "noteBn": "সংশোধিত সূচি; যোগ্য তালিকা ১০ জানুয়ারি, প্রবেশপত্র ১১ জানুয়ারি থেকে",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-12-01T00:00:00+06:00",
+        "end": "2027-01-05T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "FASS admission test",
+        "labelBn": "ভর্তি পরীক্ষা (FASS)",
+        "start": "2027-01-16T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "FST, FET & FSSS admission test",
+        "labelBn": "ভর্তি পরীক্ষা (FST, FET ও FSSS)",
+        "start": "2027-01-22T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "FBS & B.Pharm admission test",
+        "labelBn": "ভর্তি পরীক্ষা (FBS ও B.Pharm)",
+        "start": "2027-01-23T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "sust",
+    "name": "SUST",
+    "nameBn": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (SUST)",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Revised dates (moved from 26–27 Jan)",
+    "noteBn": "সংশোধিত তারিখ (২৬–২৭ জানু থেকে এগিয়ে আনা হয়েছে)",
+    "events": [
+      {
+        "label": "A unit admission test",
+        "labelBn": "এ ইউনিট ভর্তি পরীক্ষা",
+        "start": "2027-01-17T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "B unit admission test",
+        "labelBn": "বি ইউনিট ভর্তি পরীক্ষা",
+        "start": "2027-01-18T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "cuet",
+    "name": "CUET",
+    "nameBn": "চুয়েট",
+    "cat": "Engineering",
+    "status": "probable",
+    "note": "Tentative date; official circular awaited",
+    "noteBn": "সম্ভাব্য তারিখ; অফিসিয়াল সার্কুলার এখনো প্রকাশিত হয়নি",
+    "events": [
+      {
+        "label": "Admission test (probable)",
+        "labelBn": "ভর্তি পরীক্ষা (সম্ভাব্য)",
+        "start": "2027-01-23T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "hstu",
+    "name": "HSTU",
+    "nameBn": "হাজী দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (HSTU)",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Tests run 24–28 Jan 2027; detailed unit schedule awaited",
+    "noteBn": "পরীক্ষা ২৪–২৮ জানুয়ারি ২০২৭; বিস্তারিত সূচি পরে জানানো হবে",
+    "events": [
+      {
+        "label": "Admission tests (24–28 Jan)",
+        "labelBn": "ভর্তি পরীক্ষা (২৪–২৮ জানুয়ারি)",
+        "start": "2027-01-24T00:00:00+06:00",
+        "end": "2027-01-28T23:59:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "ruet",
+    "name": "RUET",
+    "nameBn": "রুয়েট",
+    "cat": "Engineering",
+    "status": "confirmed",
+    "note": "18,000 candidates for 1,260 seats; MCQ test at RUET & BUET",
+    "noteBn": "১,২৬০ আসনের বিপরীতে ১৮,০০০ পরীক্ষার্থী; রুয়েট ও বুয়েট কেন্দ্রে পরীক্ষা",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-12-12T00:00:00+06:00",
+        "end": "2027-01-07T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "Admission test",
+        "labelBn": "ভর্তি পরীক্ষা",
+        "start": "2027-01-28T09:30:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "butex",
+    "name": "BUTEX",
+    "nameBn": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় (BUTEX)",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "630 seats; application start moved from 1 Dec to 10 Dec",
+    "noteBn": "আসন ৬৩০টি; আবেদন ১ ডিসেম্বরের পরিবর্তে ১০ ডিসেম্বর থেকে শুরু",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-12-10T00:00:00+06:00",
+        "end": "2027-01-10T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "Admission test",
+        "labelBn": "ভর্তি পরীক্ষা",
+        "start": "2027-01-29T10:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "maritime",
+    "name": "Maritime University",
+    "nameBn": "মেরিটাইম বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Revised schedule (moved from Dec); admit cards 17–28 Jan",
+    "noteBn": "সংশোধিত সূচি (ডিসেম্বর থেকে পরিবর্তিত); প্রবেশপত্র ১৭–২৮ জানু",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-12-05T00:00:00+06:00",
+        "end": "2026-12-31T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "FEOS admission test",
+        "labelBn": "ভর্তি পরীক্ষা (FEOS)",
+        "start": "2027-01-29T10:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "FET admission test",
+        "labelBn": "ভর্তি পরীক্ষা (FET)",
+        "start": "2027-01-29T15:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "FMGP admission test",
+        "labelBn": "ভর্তি পরীক্ষা (FMGP)",
+        "start": "2027-01-30T10:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "FSA admission test",
+        "labelBn": "ভর্তি পরীক্ষা (FSA)",
+        "start": "2027-01-30T15:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "cu",
+    "name": "Chittagong University (CU)",
+    "nameBn": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Application window moved to Dec to allow supplementary HSC candidates",
+    "noteBn": "সম্পূরক এইচএসসি পরীক্ষার্থীদের সুযোগ দিতে আবেদন ডিসেম্বর থেকে শুরু",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-12-10T00:00:00+06:00",
+        "end": "2027-01-10T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "C unit exam (Business)",
+        "labelBn": "সি ইউনিট পরীক্ষা (বাণিজ্য)",
+        "start": "2027-01-29T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "A unit exam (Science)",
+        "labelBn": "এ ইউনিট পরীক্ষা (বিজ্ঞান)",
+        "start": "2027-01-30T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "B1 sub-unit exam",
+        "labelBn": "বি১ উপ-ইউনিট পরীক্ষা",
+        "start": "2027-02-03T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "B2 sub-unit exam",
+        "labelBn": "বি২ উপ-ইউনিট পরীক্ষা",
+        "start": "2027-02-04T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "B unit exam (Humanities)",
+        "labelBn": "বি ইউনিট পরীক্ষা (মানবিক)",
+        "start": "2027-02-05T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "D unit exam (Social Science)",
+        "labelBn": "ডি ইউনিট পরীক্ষা (সমাজবিজ্ঞান)",
+        "start": "2027-02-06T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "D1 sub-unit exam",
+        "labelBn": "ডি১ উপ-ইউনিট পরীক্ষা",
+        "start": "2027-02-08T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "aviation",
+    "name": "Aviation University (AAUB)",
+    "nameBn": "এভিয়েশন বিশ্ববিদ্যালয় (AAUB)",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Undergraduate admission test on 30 Jan 2027",
+    "noteBn": "স্নাতক ভর্তি পরীক্ষা ৩০ জানুয়ারি ২০২৭",
+    "events": [
+      {
+        "label": "Admission test",
+        "labelBn": "ভর্তি পরীক্ষা",
+        "start": "2027-01-30T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "buet",
+    "name": "BUET",
+    "nameBn": "বুয়েট",
+    "cat": "Engineering",
+    "status": "confirmed",
+    "note": "1,309 seats; fee payment until 8 Jan 2027 (moved from 16 Jan)",
+    "noteBn": "আসন ১,৩০৯টি; ফি জমা ৮ জানু পর্যন্ত (পরীক্ষা ১৬ জানু থেকে ১ ফেব্রু করা হয়েছে)",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-12-01T00:00:00+06:00",
+        "end": "2027-01-07T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "Admission test",
+        "labelBn": "ভর্তি পরীক্ষা",
+        "start": "2027-02-01T09:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "ku",
+    "name": "Khulna University (KU)",
+    "nameBn": "খুলনা বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Revised schedule (moved from 17–18 Dec)",
+    "noteBn": "সংশোধিত সূচি (১৭–১৮ ডিসেম্বর থেকে ৪–৫ ফেব্রুয়ারি করা হয়েছে)",
+    "events": [
+      {
+        "label": "A & B unit exams (Science / Bio)",
+        "labelBn": "এ ও বি ইউনিট পরীক্ষা (বিজ্ঞান / জীববিজ্ঞান)",
+        "start": "2027-02-04T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "C & D unit exams (Arts / Business)",
+        "labelBn": "সি ও ডি ইউনিট পরীক্ষা (মানবিক / বাণিজ্য)",
+        "start": "2027-02-05T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "mist",
+    "name": "MIST",
+    "nameBn": "এমআইএসটি",
+    "cat": "Engineering",
+    "status": "confirmed",
+    "note": "Official 3 Dec notice; all test centres in Dhaka",
+    "noteBn": "৩ ডিসেম্বরের অফিসিয়াল নোটিশ; সব পরীক্ষা ঢাকায় অনুষ্ঠিত হবে",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2027-01-05T10:00:00+06:00",
+        "end": "2027-01-21T23:59:00+06:00",
+        "time": true
+      },
+      {
+        "label": "C unit exam (Science)",
+        "labelBn": "সি ইউনিট পরীক্ষা (বিজ্ঞান)",
+        "start": "2027-02-05T10:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "A unit exam (Engineering & URP)",
+        "labelBn": "এ ইউনিট পরীক্ষা (ইঞ্জিনিয়ারিং)",
+        "start": "2027-02-06T09:00:00+06:00",
+        "time": true
+      },
+      {
+        "label": "B unit exam (Architecture drawing)",
+        "labelBn": "বি ইউনিট পরীক্ষা (স্থাপত্য ড্রয়িং)",
+        "start": "2027-02-06T14:00:00+06:00",
+        "time": true
+      }
+    ]
+  },
+  {
+    "id": "cou",
+    "name": "Comilla University (CoU)",
+    "nameBn": "কুমিল্লা বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Tests 5–7 Feb 2027; window moved for supplementary HSC candidates",
+    "noteBn": "পরীক্ষা ৫–৭ ফেব্রুয়ারি ২০২৭; সম্পূরক পরীক্ষার্থীদের সুযোগে আবেদন সূচি পরিবর্তন",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-12-10T00:00:00+06:00",
+        "end": "2026-12-31T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "A unit exam",
+        "labelBn": "এ ইউনিট পরীক্ষা",
+        "start": "2027-02-05T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "B unit exam",
+        "labelBn": "বি ইউনিট পরীক্ষা",
+        "start": "2027-02-06T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "C unit exam",
+        "labelBn": "সি ইউনিট পরীক্ষা",
+        "start": "2027-02-07T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "ru",
+    "name": "Rajshahi University (RU)",
+    "nameBn": "রাজশাহী বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "confirmed",
+    "note": "Tests held in 7 divisional cities (moved from Jan to Feb)",
+    "noteBn": "৭টি বিভাগীয় শহরে পরীক্ষা হবে (জানুয়ারি থেকে ফেব্রুয়ারিতে নেওয়া হয়েছে)",
+    "events": [
+      {
+        "label": "Preliminary application",
+        "labelBn": "প্রাথমিক আবেদন",
+        "start": "2026-11-15T00:00:00+06:00",
+        "end": "2026-11-30T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "B unit exam (Business)",
+        "labelBn": "বি ইউনিট পরীক্ষা (বাণিজ্য)",
+        "start": "2027-02-12T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "C unit exam (Science)",
+        "labelBn": "সি ইউনিট পরীক্ষা (বিজ্ঞান)",
+        "start": "2027-02-13T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "A unit exam (Humanities)",
+        "labelBn": "এ ইউনিট পরীক্ষা (মানবিক)",
+        "start": "2027-02-20T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "gst",
+    "name": "GST Cluster (General, Science & Tech)",
+    "nameBn": "গুচ্ছ (GST) ভর্তি",
+    "cat": "Cluster",
+    "status": "confirmed",
+    "note": "20-university cluster; GPA requirements relaxed",
+    "noteBn": "২০ বিশ্ববিদ্যালয়ের গুচ্ছ; জিপিএ শর্ত শিথিল করা হয়েছে",
+    "events": [
+      {
+        "label": "Online application",
+        "labelBn": "অনলাইনে আবেদন",
+        "start": "2026-12-09T00:00:00+06:00",
+        "end": "2027-01-10T23:59:00+06:00",
+        "time": false
+      },
+      {
+        "label": "B unit exam (Humanities)",
+        "labelBn": "বি ইউনিট পরীক্ষা (মানবিক)",
+        "start": "2027-03-19T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "C & D unit exam (Business / Arch)",
+        "labelBn": "সি ও ডি ইউনিট পরীক্ষা (বাণিজ্য / স্থাপত্য)",
+        "start": "2027-03-20T00:00:00+06:00",
+        "time": false
+      },
+      {
+        "label": "A unit exam (Science)",
+        "labelBn": "এ ইউনিট পরীক্ষা (বিজ্ঞান)",
+        "start": "2027-03-27T00:00:00+06:00",
+        "time": false
+      }
+    ]
+  },
+  {
+    "id": "iut",
+    "name": "IUT",
+    "nameBn": "আইইউটি",
+    "cat": "Engineering",
+    "status": "tba",
+    "note": "Dates not announced yet",
+    "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
+    "events": []
+  },
+  {
+    "id": "nursing",
+    "name": "Nursing",
+    "nameBn": "নার্সিং",
+    "cat": "Medical",
+    "status": "tba",
+    "note": "Dates not announced yet",
+    "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
+    "events": []
+  },
+  {
+    "id": "dutech",
+    "name": "DU Technology unit",
+    "nameBn": "ঢাবি প্রযুক্তি ইউনিট",
+    "cat": "Public",
+    "status": "tba",
+    "note": "Dates not announced yet",
+    "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
+    "events": []
+  },
+  {
+    "id": "butexcol",
+    "name": "BUTEX affiliated colleges",
+    "nameBn": "বুটেক্স অধিভুক্ত কলেজ",
+    "cat": "Public",
+    "status": "tba",
+    "note": "Dates not announced yet",
+    "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
+    "events": []
+  },
+  {
+    "id": "bhpi",
+    "name": "BHPI",
+    "nameBn": "বাংলাদেশ হেলথ প্রফেশনস ইনস্টিটিউট (BHPI)",
+    "cat": "Medical",
+    "status": "tba",
+    "note": "Dates not announced yet",
+    "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
+    "events": []
+  },
+  {
+    "id": "dcu",
+    "name": "Dhaka Central University",
+    "nameBn": "ঢাকা সেন্ট্রাল ইউনিভার্সিটি",
+    "cat": "Private",
+    "status": "tba",
+    "note": "Dates not announced yet",
+    "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
+    "events": []
+  },
+  {
+    "id": "nu",
+    "name": "National University (NU)",
+    "nameBn": "জাতীয় বিশ্ববিদ্যালয়",
+    "cat": "Public",
+    "status": "tba",
+    "note": "Dates not announced yet",
+    "noteBn": "তারিখ এখনো ঘোষণা হয়নি",
+    "events": []
+  }
 ]
