@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { ask } from './ai.mjs';
 
 const kind = process.argv[2] === 'night' ? 'night' : 'morning';
 const token = process.env.TG_BOT_TOKEN;
@@ -15,30 +16,74 @@ if (!fs.existsSync(filePath)) {
   process.exit(0);
 }
 
-const { text = '', text_bn = '' } = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-
-function escapeHtml(str) {
-  return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const { text = '' } = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+if (!text.trim()) {
+  console.log('Empty brief, skipping.');
+  process.exit(0);
 }
 
-function formatForTelegram(md) {
-  return escapeHtml(md)
+const title = kind === 'morning' ? '🌅 Morning Briefing' : '🌙 Night Briefing';
+const dateStr = new Date().toLocaleDateString('en-US', {
+  timeZone: 'Asia/Dhaka',
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+});
+
+const prompt = `Convert the news brief below into a super-clean, well-structured Telegram message in valid Telegram HTML.
+
+RULES:
+- Select the top 8 to 10 most important stories grouped into these 4 sections (skip a section if empty):
+  <b>🤖 Tech &amp; AI</b>
+  <b>🇧🇩 Bangladesh</b>
+  <b>🎓 Education &amp; Admission</b>
+  <b>💼 Business</b>
+- Number the stories 1, 2, 3... continuously across the briefing.
+- For EACH story, use this exact paired format (English and Bangla together):
+1. <b>Short clear headline</b>
+🇺🇸 <b>EN:</b> 1-2 concise sentences on what happened and why it matters.
+
+🇧🇩 <b>BN:</b> Natural Bangla translation of the exact same 1-2 sentences.
+<i>(Source Name)</i>
+
+- Escape & as &amp; in plain text.
+- Use ONLY <b>, <i>, and <a> tags. Do NOT use Markdown (** or ## or ---).
+- Keep the total length concise and scannable. Output ONLY the formatted HTML body (no intro/outro).
+
+SOURCE BRIEF:
+${text}`;
+
+let formatted = await ask(prompt);
+
+if (!formatted.trim()) {
+  formatted = text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
     .replace(/^---$/gm, '')
     .replace(/^##\s+(.+)$/gm, '\n<b>$1</b>')
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
-    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+} else {
+  formatted = formatted
+    .replace(/^```html\s*/i, '')
+    .replace(/^```\s*/i, '')
+    .replace(/```\s*$/i, '')
     .trim();
 }
 
-function chunkText(str, maxLen = 3800) {
+const fullMessage = `<b>📰 ${title} — ${dateStr}</b>\n\n${formatted}`;
+
+function chunkByBlocks(str, maxLen = 3800) {
+  const blocks = str.split(/\n{2,}(?=\d+\.|<b>📰|<b>🤖|<b>🇧🇩|<b>🎓|<b>💼)/);
   const chunks = [];
   let current = '';
-  for (const line of str.split('\n')) {
-    if (current.length + line.length + 1 > maxLen) {
+  for (const block of blocks) {
+    if (current.length + block.length + 2 > maxLen) {
       if (current.trim()) chunks.push(current.trim());
-      current = line;
+      current = block;
     } else {
-      current += (current ? '\n' : '') + line;
+      current += (current ? '\n\n' : '') + block;
     }
   }
   if (current.trim()) chunks.push(current.trim());
@@ -62,17 +107,8 @@ async function sendChunk(msg) {
   }
 }
 
-const title = kind === 'morning' ? '🌅 Morning Brief' : '🌙 Night Brief';
-
-for (const [label, content] of [
-  [`${title} (English)`, text],
-  [`${title} (বাংলা)`, text_bn],
-]) {
-  if (!content.trim()) continue;
-  const formatted = `<b>${label}</b>\n\n${formatForTelegram(content)}`;
-  for (const chunk of chunkText(formatted)) {
-    await sendChunk(chunk);
-  }
+for (const chunk of chunkByBlocks(fullMessage)) {
+  await sendChunk(chunk);
 }
 
-console.log('Telegram brief sent:', kind);
+console.log('Structured bilingual Telegram brief sent:', kind);
