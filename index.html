@@ -93,8 +93,7 @@ function evRow(e){const tg=target(e),t=L[lang],lb=lang==='bn'&&e.labelBn?e.label
  const when=fmt(e.start,e.time)+(e.end?' → '+fmt(e.end,e.time):'');
  return `<div class="ev"><div><div class="l">${esc(lb)}</div><div class="d">${when}${tg?' · '+t[tg.k]:''}</div></div>${tg?`<div class="cd" data-t="${tg.t}">${cdHtml(tg.t)}</div>`:`<div class="done">${t.done}</div>`}</div>`}
 function renderAdm(){const t=L[lang];
- const sorted=[...adm].sort((a,b)=>{const f=u=>Math.min(...u.events.map(e=>{const g=target(e);return g?g.t:Infinity}),Infinity);return f(a)-f(b)});
- document.getElementById('list').innerHTML=sorted.map(u=>`<div class="card"><div class="uh"><div><b>${esc(lang==='bn'&&u.nameBn?u.nameBn:u.name)}</b><div class="cat">${esc(u.cat)}</div></div><span class="chip ${u.status}">${t[u.status]}</span></div>${u.note?`<div class="note">${esc(lang==='bn'&&u.noteBn?u.noteBn:u.note)}</div>`:''}${u.events.map(evRow).join('')}</div>`).join('')}
+const sorted=[...adm]; document.getElementById('list').innerHTML=sorted.map(u=>`<div class="card"><div class="uh"><div><b>${esc(lang==='bn'&&u.nameBn?u.nameBn:u.name)}</b><div class="cat">${esc(u.cat)}</div></div><span class="chip ${u.status}">${t[u.status]}</span></div>${u.note?`<div class="note">${esc(lang==='bn'&&u.noteBn?u.noteBn:u.note)}</div>`:''}${u.events.map(evRow).join('')}</div>`).join('')}
 function renderNext(){const t=L[lang],all=[];
  adm.forEach(u=>u.events.forEach(e=>{const g=target(e);if(g)all.push({u,e,g})}));all.sort((a,b)=>a.g.t-b.g.t);
  document.getElementById('next').innerHTML=all.slice(0,5).map(x=>`<div class="nc"><small>${t[x.g.k]} · ${esc(x.u.short||x.u.name.split(' (')[0])}</small><div class="t">${esc(lang==='bn'&&x.e.labelBn?x.e.labelBn:x.e.label)}</div><div class="cd" data-t="${x.g.t}">${cdHtml(x.g.t)}</div></div>`).join('')}
