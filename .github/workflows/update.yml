@@ -1,11 +1,9 @@
 name: update
 on:
   schedule:
-    - cron: "*/15 * * * *"
-    - cron: "0 0 * * *"
-    - cron: "0 6 * * *"
-    - cron: "0 12 * * *"
-    - cron: "0 16 * * *"
+    - cron: "17 */2 * * *"
+    - cron: "5 3 * * *"
+    - cron: "5 15 * * *"
   workflow_dispatch:
     inputs:
       brief:
@@ -31,15 +29,18 @@ jobs:
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: |
           B="${{ github.event.inputs.brief }}"
-          [ "${{ github.event.schedule }}" = "0 0 * * *" ] && B=morning
-          [ "${{ github.event.schedule }}" = "0 16 * * *" ] && B=night
+          [ "${{ github.event.schedule }}" = "5 3 * * *" ] && B=morning
+          [ "${{ github.event.schedule }}" = "5 15 * * *" ] && B=night
           if [ "$B" = "morning" ] || [ "$B" = "night" ]; then
             node scripts/summarize.mjs $B || true
             node scripts/telegram.mjs $B || true
           fi
-          case "${{ github.event.schedule }}" in "0 0 * * *"|"0 6 * * *"|"0 12 * * *"|"0 16 * * *") B=gk;; esac
+          case "${{ github.event.schedule }}" in "5 3 * * *"|"5 15 * * *") B=gk;; esac
           [ "${{ github.event.inputs.brief }}" = "gk" ] && B=gk
-          if [ "$B" = "gk" ] || [ "$B" = "morning" ] || [ "$B" = "night" ]; then node scripts/gk.mjs || true; fi
+          if [ "$B" = "gk" ] || [ "$B" = "morning" ] || [ "$B" = "night" ]; then
+            node scripts/gk.mjs || true
+            [ "$B" = "gk" ] && node scripts/gk-telegram.mjs || true
+          fi
       - name: Save
         run: |
           git config user.name "news-bot"; git config user.email "bot@users.noreply.github.com"
