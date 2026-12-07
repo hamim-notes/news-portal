@@ -30,10 +30,40 @@ function pickItems(key, count = 2) {
 
 const national = pickItems('national', 2);
 const intl = pickItems('intl', 2);
+const picked = [...national, ...intl];
 
-if (!national.length && !intl.length) {
+if (!picked.length) {
   console.log('No GK items available.');
   process.exit(0);
+}
+
+function esc(s = '') {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+// Get 1-line short detail in JSON (safe, never breaks HTML)
+let details = [];
+try {
+  const prompt = `For each GK Q&A below, write 1 very short sentence of exam context/detail (in English and Bangla combined, max 25 words total). Return ONLY a JSON array of strings in the exact same order.
+
+${JSON.stringify(picked.map(c => ({ q: c.q, a: c.a, tag: c.tag })))}`;
+  const raw = await ask(prompt, true);
+  const parsed = JSON.parse(raw.replace(/```json|```/g, '').trim());
+  if (Array.isArray(parsed)) details = parsed;
+} catch (e) {
+  console.log('Detail generation skipped:', e.message);
+}
+
+function formatBlock(arr, startIdx) {
+  return arr
+    .map((c, i) => {
+      const idx = startIdx + i;
+      const d = details[idx - 1] || `Category: ${c.tag || 'GK'}`;
+      const qBn = c.qBn ? `\n${esc(c.qBn)}` : '';
+      const aBn = c.aBn ? ` (${esc(c.aBn)})` : '';
+      return `${idx}. <b>${esc(c.q)}</b>${qBn}\n✅ <b>Ans:</b> ${esc(c.a)}${aBn}\n📌 <i>${esc(d)}</i>`;
+    })
+    .join('\n\n');
 }
 
 const timeStr = new Date().toLocaleTimeString('en-US', {
@@ -43,63 +73,36 @@ const timeStr = new Date().toLocaleTimeString('en-US', {
   hour12: true,
 });
 
-const payload = { national, intl };
-const prompt = `Format these Bangladesh National and International GK items into a crisp, exam-focused Telegram message in valid Telegram HTML.
+const msg = [
+  `<b>🧠 Hourly GK Update — ${esc(timeStr)}</b>`,
+  national.length ? `<b>🇧🇩 National GK (বাংলাদেশ)</b>\n\n${formatBlock(national, 1)}` : '',
+  intl.length ? `<b>🌍 International GK (আন্তর্জাতিক)</b>\n\n${formatBlock(intl, national.length + 1)}` : '',
+]
+  .filter(Boolean)
+  .join('\n\n')
+  .slice(0, 4000);
 
-RULES:
-- Use two sections:
-  <b>🇧🇩 National GK (বাংলাদেশ)</b>
-  <b>🌍 International GK (আন্তর্জাতিক)</b>
-- For EACH item, output ONLY:
-  1. <b>[Main line / Question in English]</b> ([Bangla question])
-  ✅ <b>Ans:</b> [Short exact answer in English] ([Bangla answer])
-  📌 <i>[1 concise sentence of short context/detail in English & Bangla.]</i>
-
-- Add a blank line between items.
-- Escape & as &amp; in plain text.
-- Use ONLY <b> and <i> tags. No Markdown (** or ## or ---).
-- Output ONLY the formatted HTML body.
-
-DATA:
-${JSON.stringify(payload)}`;
-
-let body = await ask(prompt);
-
-function esc(s = '') {
-  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+async function sendTelegram(text, html = true) {
+  const payload = { chat_id: chatId, text, disable_web_page_preview: true };
+  if (html) payload.parse_mode = 'HTML';
+  const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  });
+  return res.json();
 }
 
-if (!body.trim()) {
-  const fmtList = (arr, start) =>
-    arr
-      .map(
-        (c, i) =>
-          `${start + i}. <b>${esc(c.q)}</b>\n${esc(c.qBn || '')}\n✅ <b>Ans:</b> ${esc(c.a)}${c.aBn ? ` (${esc(c.aBn)})` : ''}\n📌 <i>Category: ${esc(c.tag || 'GK')}</i>`
-      )
-      .join('\n\n');
-  body = `<b>🇧🇩 National GK (বাংলাদেশ)</b>\n\n${fmtList(national, 1)}\n\n<b>🌍 International GK (আন্তর্জাতিক)</b>\n\n${fmtList(intl, national.length + 1)}`;
-} else {
-  body = body.replace(/^```html\s*/i, '').replace(/^```\s*/i, '').replace(/```\s*$/i, '').trim();
+let res = await sendTelegram(msg, true);
+if (!res.ok) {
+  console.log('HTML send failed, retrying plain text:', JSON.stringify(res));
+  res = await sendTelegram(msg.replace(/<[^>]+>/g, ''), false);
+}
+if (!res.ok) {
+  throw new Error(`Telegram API error: ${JSON.stringify(res)}`);
 }
 
-const msg = `<b>🧠 Hourly GK Update — ${timeStr}</b>\n\n${body}`;
-
-const res = await fetch(`[https://api.telegram.org/bot$](https://api.telegram.org/bot$){token}/sendMessage`, {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify({
-    chat_id: chatId,
-    text: msg.slice(0, 4000),
-    parse_mode: 'HTML',
-    disable_web_page_preview: true,
-  }),
-});
-const data = await res.json();
-if (!data.ok) {
-  throw new Error(`Telegram API error: ${JSON.stringify(data)}`);
-}
-
-const newlySent = [...national, ...intl].map(c => c.q.toLowerCase());
+const newlySent = picked.map(c => c.q.toLowerCase());
 const updatedSent = [...new Set([...newlySent, ...sentList])].slice(0, 500);
 fs.writeFileSync(sentPath, JSON.stringify(updatedSent));
 console.log('Hourly GK sent to Telegram:', newlySent.length);
